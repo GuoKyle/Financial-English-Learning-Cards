@@ -610,5 +610,140 @@
     "front": "交行北分",
     "back": "Bank of Communications (BOCOM) Beijing Branch",
     "note": "注意交通银行的缩写为 BOCOM，可以一个个字母念出来，也可以说/bəʊkɒm/。"
+  },
+  {
+    "id": 69,
+    "issue": "06",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "国家金融管理中心",
+    "back": "national financial regulation center",
+    "note": "【原句搭配】服务保障国家金融管理中心功能（provide efficient services for Beijing to function as the national financial regulation center）。\n【易错提示】北京“四个中心”之外的特色功能定位，此处“管理”译为 regulation（监管/管理），而非 management。"
+  },
+  {
+    "id": 70,
+    "issue": "06",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "丽泽金融商务区",
+    "back": "Lize Financial Business District",
+    "note": "【原句搭配】强化金融街、丽泽金融商务区联动发展（strengthen the coordinated development of Financial Street and Lize Financial Business District）。\n【背景补充】北京新兴金融产业集聚区。"
+  },
+  {
+    "id": 71,
+    "issue": "06",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "中关村科创金融改革试验区",
+    "back": "Zhongguancun Experimental Zone for Innovation Finance",
+    "note": "【原句搭配】加快中关村科创金融改革试验区建设（speed up the development of the Zhongguancun Experimental Zone for Innovation Finance）。\n【译法解析】“试验区”官方规范译为 Experimental Zone（区别于自贸区的 Pilot Free Trade Zone）。"
+  },
+  {
+    "id": 72,
+    "issue": "06",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "科创债",
+    "back": "sci-tech innovation bonds",
+    "note": "【原句搭配】科创债发行规模居全国前列（The scale of sci-tech innovation bonds issued in Beijing ranked among the top nationwide）。\n【高频缩写】“科技创新”在政府工作报告中固定译为 sci-tech innovation。"
+  },
+  {
+    "id": 73,
+    "issue": "06",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "总市值",
+    "back": "total market capitalization/ total market cap",
+    "note": "【原句搭配】北京证券交易所上市公司达288家、总市值超8600亿元（A total of 288 companies were listed on Beijing Stock Exchange, with their total market capitalization exceeding 860 billion yuan）。\n【口译补充】金融口语与投行路演中常简称为 total market cap。"
+  },
+  {
+    "id": 74,
+    "issue": "06",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "国家级大基金",
+    "back": "national-level flagship funds",
+    "note": "【原句搭配】累计落地35支国家级大基金（A cumulative total of 35 national-level flagship funds were launched in Beijing）。\n【亮点选词】此处“大基金”未直译为 big funds，而是脱壳意译为 flagship funds（旗舰基金/重磅基金）。"
+  },
+  {
+    "id": 75,
+    "issue": "06",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "普惠小微企业贷款",
+    "back": "inclusive loans to micro and small businesses",
+    "note": "【原句搭配】普惠小微企业贷款余额超万亿元（Inclusive loans to micro and small businesses surpassed one trillion yuan）。\n【词汇复现】与第1期“普惠金融（inclusive finance）”一脉相承，用 inclusive 精准对应“普惠”。"
+  },
+  {
+    "id": 76,
+    "issue": "06",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "超长期特别国债",
+    "back": "ultra-long special treasury bonds",
+    "note": "【原句搭配】积极争取超长期特别国债等各类资金（proactively seek diverse funding sources, including ultra-long special treasury bonds）。\n【构词解析】ultra-long 表示“超长期”；“国债”使用美式财政高频词 treasury bonds。"
+  },
+  {
+    "id": 77,
+    "issue": "06",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "地方政府专项债“自审自发”试点",
+    "back": "self-review and self-issuance pilot program for local government special-purpose bonds",
+    "note": "【原句搭配】推进地方政府专项债“自审自发”试点（advanced the self-review and self-issuance pilot program for local government special-purpose bonds）。\n【结构拆解】中文定语较长，英文将“试点（pilot program）”前置作核心词，用 for 引出具体债券类型。"
+  },
+  {
+    "id": 78,
+    "issue": "06",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "零基预算改革",
+    "back": "zero-based budgeting reform",
+    "note": "【原句搭配】深入推进零基预算改革，完善政府债务管理机制（push forward the zero-based budgeting reform, improve mechanisms for managing government debt）。\n【术语解析】zero-based budgeting（ZBB）指不以上年预算为基数、一切从零开始重新核定的预算编制方式。"
+  },
+  {
+    "id": 79,
+    "issue": "06",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "金融服务实体经济能效不断提升，北京证券交易所上市公司达288家、总市值超8600亿元。",
+    "back": "The financial sector has become increasingly effective in supporting the real economy. A total of 288 companies were listed on Beijing Stock Exchange, with their total market capitalization exceeding 860 billion yuan.",
+    "note": "【亮点选词】real economy（实体经济）；market capitalization（总市值）。\n【句法解析】“能效不断提升”灵活转化为部门作主语的 has become increasingly effective in...；后半句用 with 独立主格结构补充市值数据，衔接自然。"
+  },
+  {
+    "id": 80,
+    "issue": "06",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "8支市级高精尖产业基金带动社会投资超千亿元。",
+    "back": "Eight municipal-level government funds dedicated to high-end, precision and cutting-edge industries catalyzed more than 100 billion yuan in private investment.",
+    "note": "【亮点选词】catalyzed（带动/催化），比普通的 drove 或 stimulated 更具金融杠杆与乘数效应的画面感。\n【政策译法】“高精尖产业”固定译为 high-end, precision and cutting-edge industries；“社会投资”在此语境下精准对应 private investment（民间/社会资本投资）。"
+  },
+  {
+    "id": 81,
+    "issue": "06",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "服务保障国家金融管理中心功能，强化金融街、丽泽金融商务区联动发展，支持北京证券交易所加强中小企业上市融资服务。",
+    "back": "We will provide efficient services for Beijing to function as the national financial regulation center, and strengthen the coordinated development of Financial Street and Lize Financial Business District. The Beijing Stock Exchange will be supported in providing better listing and financing services for SMEs.",
+    "note": "【高频缩写】SMEs（small and medium-sized enterprises，中小企业），TTS 朗读时可直接读作字母音。\n【句法解析】中文连续三个动宾短语，英文在第二句切换为被动语态（The Beijing Stock Exchange will be supported in...），避免通篇 We will 造成的句式单调。"
+  },
+  {
+    "id": 82,
+    "issue": "06",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "坚持把过紧日子作为常态，继续压减非重点非刚性及一般性支出18.2亿元，开展财政事前评估和预算评审、压减资金42.6亿元。",
+    "back": "We maintained fiscal discipline by reducing non-essential, non-obligatory general expenditures by another 1.82 billion yuan. Fiscal ex-ante assessment and budget review were conducted, cutting capital allocation by 4.26 billion yuan.",
+    "note": "【亮点选词】将“把过紧日子作为常态”地道意译为 maintained fiscal discipline（严明财政纪律）；ex-ante（事前的，源自拉丁语，经济金融领域高频词，对应 ex-post 事后的）。\n【数字换算】注意中文“亿”与英文 billion 的快速心算转换：18.2亿 = 1.82 billion，42.6亿 = 4.26 billion。"
+  },
+  {
+    "id": 83,
+    "issue": "06",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "积极稳妥化解经济金融领域风险。",
+    "back": "We will proactively and prudently defuse economic and financial risks.",
+    "note": "【亮点选词】“化解风险”在官方政经文本中固定搭配动词 defuse（原意为拆除引信，引申为化解危机/风险），切忌中式直译为 solve 或 resolve risks。"
   }
 ]
