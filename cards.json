@@ -745,5 +745,95 @@
     "front": "积极稳妥化解经济金融领域风险。",
     "back": "We will proactively and prudently defuse economic and financial risks.",
     "note": "【亮点选词】“化解风险”在官方政经文本中固定搭配动词 defuse（原意为拆除引信，引申为化解危机/风险），切忌中式直译为 solve 或 resolve risks。"
+  },
+{
+    "id": 84,
+    "issue": "07",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "一般公共预算收入",
+    "back": "general public budget revenue",
+    "note": "财政核心指标，注意“一般”译为 general，区别于政府性基金预算。"
+  },
+  {
+    "id": 85,
+    "issue": "07",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "财政事前评估和预算评审",
+    "back": "fiscal ex-ante assessment and budget review",
+    "note": "经济金融高频拉丁词 ex-ante（事前的），对应 ex-post（事后的）。"
+  },
+  {
+    "id": 86,
+    "issue": "07",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "投融资体制机制",
+    "back": "investment and financing systems and mechanisms",
+    "note": "政经高频搭配，“投融资”固定对应 investment and financing。"
+  },
+  {
+    "id": 87,
+    "issue": "07",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "企业年金和个人养老金",
+    "back": "corporate annuity schemes and the private pension system",
+    "note": "养老金融“第二、三支柱”核心概念，个人养老金译为 private pension。"
+  },
+  {
+    "id": 88,
+    "issue": "07",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "长期护理保险制度",
+    "back": "insurance schemes for long-term care",
+    "note": "民生与商业保险重点险种，业内常简称“长护险”（LTC insurance）。"
+  },
+  {
+    "id": 89,
+    "issue": "07",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "离境退税“一点通办”",
+    "back": "one-stop departure tax refund services",
+    "note": "跨境消费与税务金融服务术语，“一点通办”意译为 one-stop（一站式）。"
+  },
+  {
+    "id": 90,
+    "issue": "07",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "全市财政支出八成以上投向民生领域，累计为经营主体减轻税费负担超4900亿元。",
+    "back": "Over 80% of our fiscal spending was directed to areas vital to public wellbeing, and cumulative tax and fee reductions for market entities exceeded 490 billion yuan.",
+    "note": "【亮点选词】fiscal spending（财政支出）；tax and fee reductions（减税降费）；market entities（经营主体）。"
+  },
+  {
+    "id": 91,
+    "issue": "07",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "首次开展生态系统调节服务价值和地区生产总值交换补偿，生态涵养区绿色发展动力进一步增强。",
+    "back": "We pioneered the first GEP-R and GDP exchange compensation mechanism in China, cultivating stronger drivers for green development in eco-conservation areas.",
+    "note": "【绿色金融】GEP-R（生态系统调节服务价值）；exchange compensation mechanism（交换补偿机制）。"
+  },
+  {
+    "id": 92,
+    "issue": "07",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "面向民间资本推介重大项目总投资不低于2000亿元。",
+    "back": "We will invite private investors to invest in major projects totaling no less than 200 billion yuan.",
+    "note": "【译法解析】“民间资本”具体化为 private investors；“总投资不低于……”用分词短语 totaling no less than... 紧凑衔接。"
+  },
+  {
+    "id": 93,
+    "issue": "07",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "把更多财政资金用在发展紧要处、花在社会民生上。",
+    "back": "More fiscal funds will be directed to where they are needed most and to areas vital to people's livelihoods.",
+    "note": "【句法解析】中文对偶短语在英文中转为被动语态 will be directed to...，后接两个并列去向状语，简练地道。"
   }
 ]
