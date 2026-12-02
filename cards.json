@@ -835,5 +835,95 @@
     "front": "把更多财政资金用在发展紧要处、花在社会民生上。",
     "back": "More fiscal funds will be directed to where they are needed most and to areas vital to people's livelihoods.",
     "note": "【句法解析】中文对偶短语在英文中转为被动语态 will be directed to...，后接两个并列去向状语，简练地道。"
+  },
+  {
+    "id": 94,
+    "issue": "08",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "财政支出标准体系",
+    "back": "system of budgetary expenditure standards",
+    "note": "财政预算管理术语，注意“财政支出”在此对应 budgetary expenditure。"
+  },
+  {
+    "id": 95,
+    "issue": "08",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "成本绩效管理",
+    "back": "cost-performance management",
+    "note": "预算改革核心概念，强调财政资金投入成本与产出效益的挂钩考核。"
+  },
+  {
+    "id": 96,
+    "issue": "08",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "出资人监督体系",
+    "back": "investor oversight system",
+    "note": "国资监管高频词，国资委履行“出资人”职责在英文中译为 investor。"
+  },
+  {
+    "id": 97,
+    "issue": "08",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "要素市场化配置综合改革试点",
+    "back": "comprehensive reform pilot on the market-based allocation of production factors",
+    "note": "经济体制改革术语，“生产要素”固定对应 production factors。"
+  },
+  {
+    "id": 98,
+    "issue": "08",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "公平竞争审查制度",
+    "back": "fair competition review system",
+    "note": "全国统一大市场建设核心制度，审查政策措施是否排除或限制竞争。"
+  },
+  {
+    "id": 99,
+    "issue": "08",
+    "type": "term",
+    "tag": "2026市政府工作报告 · 金融术语",
+    "front": "新就业形态人员职业伤害保障",
+    "back": "occupational injury insurance for people in new forms of employment",
+    "note": "社保与商业保险衔接重点领域，“职业伤害保障”译为 occupational injury insurance。"
+  },
+  {
+    "id": 100,
+    "issue": "08",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "科创债发行规模居全国前列。",
+    "back": "The scale of sci-tech innovation bonds issued in Beijing ranked among the top nationwide.",
+    "note": "【句法解析】中文无主句转为以“发行规模（The scale of...）”作主语；issued in Beijing 过去分词短语作后置定语，简洁紧凑。"
+  },
+  {
+    "id": 101,
+    "issue": "08",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "副中心要素市场化配置综合改革试点获国家批复。",
+    "back": "The comprehensive reform pilot on the market-based allocation of production factors in the BMC was approved by the central government.",
+    "note": "【缩略语】BMC 即 Beijing Municipal Administrative Center（北京城市副中心）；was approved by the central government 精准对应“获国家批复”。"
+  },
+  {
+    "id": 102,
+    "issue": "08",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "常态化开展政策措施公平竞争审查，综合整治内卷式竞争。",
+    "back": "We will conduct fair-competition reviews of policies and measures on a regular basis, and comprehensively address unhealthy rat race competition.",
+    "note": "【亮点选词】“常态化”译为 on a regular basis；热词“内卷式竞争”官方译为 unhealthy rat race competition，形象地道。"
+  },
+  {
+    "id": 103,
+    "issue": "08",
+    "type": "sentence",
+    "tag": "2026市政府工作报告 · 金融金句",
+    "front": "坚持政府过紧日子，深入推进零基预算改革，完善政府债务管理机制。",
+    "back": "The government will continue to practice frugality, push forward the zero-based budgeting reform, and improve mechanisms for managing government debt.",
+    "note": "【亮点选词】“政府过紧日子”在此译为 practice frugality /fruː'ɡæləti/（厉行节约），与报告前文中的 maintained fiscal discipline 形成同义替换积累。\n 注意debt的读音是/det/，b不发音。"
   }
 ]
